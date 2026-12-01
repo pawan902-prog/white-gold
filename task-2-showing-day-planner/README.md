@@ -4,7 +4,7 @@ A mobile-friendly web app for GTA realtors to check the 7-day weather outlook, s
 
 - **Developer:** Pawan Mehra
 - **Live App (Vercel):** _Add your Vercel URL after deploying_
-- **GitHub Repository:** https://github.com/pawanmehra890/white-gold
+- **GitHub Repository:** https://github.com/pawan902-prog/white-gold
 - **Video Walkthrough:** _Add your 5–10 minute Loom/YouTube link_
 
 ---
